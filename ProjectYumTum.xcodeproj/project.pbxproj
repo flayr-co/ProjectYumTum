@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		525509CE2FD9376200770BDB /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 525509CD2FD9376200770BDB /* FirebaseAuth */; };
+		525509D02FD9376200770BDB /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 525509CF2FD9376200770BDB /* FirebaseDatabase */; };
+		525509D22FD9376200770BDB /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 525509D12FD9376200770BDB /* FirebaseFirestore */; };
+		525509D42FD9376200770BDB /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 525509D32FD9376200770BDB /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5236BB092FD7D5EC00D7D41D /* ProjectYumTum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProjectYumTum.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +30,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				525509D02FD9376200770BDB /* FirebaseDatabase in Frameworks */,
+				525509D42FD9376200770BDB /* FirebaseStorage in Frameworks */,
+				525509CE2FD9376200770BDB /* FirebaseAuth in Frameworks */,
+				525509D22FD9376200770BDB /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +76,10 @@
 			);
 			name = ProjectYumTum;
 			packageProductDependencies = (
+				525509CD2FD9376200770BDB /* FirebaseAuth */,
+				525509CF2FD9376200770BDB /* FirebaseDatabase */,
+				525509D12FD9376200770BDB /* FirebaseFirestore */,
+				525509D32FD9376200770BDB /* FirebaseStorage */,
 			);
 			productName = ProjectYumTum;
 			productReference = 5236BB092FD7D5EC00D7D41D /* ProjectYumTum.app */;
@@ -94,6 +109,9 @@
 			);
 			mainGroup = 5236BB002FD7D5EC00D7D41D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				525509CC2FD9376200770BDB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5236BB0A2FD7D5EC00D7D41D /* Products */;
 			projectDirPath = "";
@@ -351,6 +369,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		525509CC2FD9376200770BDB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.14.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		525509CD2FD9376200770BDB /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 525509CC2FD9376200770BDB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		525509CF2FD9376200770BDB /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 525509CC2FD9376200770BDB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		525509D12FD9376200770BDB /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 525509CC2FD9376200770BDB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		525509D32FD9376200770BDB /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 525509CC2FD9376200770BDB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5236BB012FD7D5EC00D7D41D /* Project object */;
 }
